@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GLcorp | Gestão Estratégica de RH</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary-color: #00d2ff;
+            --secondary-color: #3a7bd5;
+            --dark-bg: #0f172a;
+            --card-bg: #1e293b;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: #ffffff;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+            overflow-x: hidden;
+        }
+
+        .navbar {
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .hero-section {
+            padding: 160px 0 100px;
+            background: radial-gradient(circle at top right, rgba(58, 123, 213, 0.2), transparent);
+        }
+
+        .btn-gl {
+            background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+            border: none;
+            color: white;
+            padding: 12px 30px;
+            font-weight: bold;
+            border-radius: 50px;
+            transition: transform 0.3s ease;
+        }
+
+        .btn-gl:hover {
+            transform: translateY(-3px);
+            color: white;
+            box-shadow: 0 10px 20px rgba(0, 210, 255, 0.3);
+        }
+
+        .feature-card {
+            background: var(--card-bg);
+            border: 1px solid rgba(255,255,255,0.05);
+            padding: 30px;
+            border-radius: 20px;
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            border-color: var(--primary-color);
+            transform: translateY(-10px);
+        }
+
+        .icon-box {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            background: -webkit-linear-gradient(var(--primary-color), var(--secondary-color));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .map-container {
+            border-radius: 20px;
+            overflow: hidden;
+            border: 2px solid var(--card-bg);
+        }
+
+        footer {
+            padding: 50px 0;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#">GL<span style="color: var(--primary-color)">corp</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#solucoes">Soluções</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                    <li class="nav-item"><a class="btn btn-gl ms-lg-3" href="#">Teste Grátis</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6" data-aos="fade-right">
+                    <h1 class="display-3 fw-bold mb-4">Gestão de RH Inteligente e <span style="color: var(--primary-color)">Escalável</span></h1>
+                    <p class="lead mb-5 text-secondary">A GLcorp oferece a plataforma definitiva para automação de processos, engajamento de talentos e análise de dados para o seu RH.</p>
+                    <div class="d-flex gap-3">
+                        <button class="btn btn-gl">Começar Agora</button>
+                        <button class="btn btn-outline-light rounded-pill px-4">Ver Demo</button>
+                    </div>
+                </div>
+                <div class="col-lg-6 mt-5 mt-lg-0" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Dashboard RH" class="img-fluid rounded-4 shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="solucoes" class="py-5">
+        <div class="container py-5">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="display-5 fw-bold">Por que escolher a GLcorp?</h2>
+                <p class="text-secondary">Tecnologia que humaniza o seu departamento pessoal.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-card text-center">
+                        <div class="icon-box"><i class="fas fa-rocket"></i></div>
+                        <h3>Onboarding Rápido</h3>
+                        <p class="text-secondary">Contrate e integre novos colaboradores em minutos com nossa automação digital.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-card text-center">
+                        <div class="icon-box"><i class="fas fa-chart-line"></i></div>
+                        <h3>People Analytics</h3>
+                        <p class="text-secondary">Dados precisos para tomar decisões estratégicas sobre o seu capital humano.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-card text-center">
+                        <div class="icon-box"><i class="fas fa-shield-halved"></i></div>
+                        <h3>Segurança Total</h3>
+                        <p class="text-secondary">Conformidade total com a LGPD e criptografia de ponta a ponta.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-5 bg-dark">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-5 mb-lg-0" data-aos="fade-left">
+                    <h2 class="display-6 fw-bold mb-4">Onde Estamos</h2>
+                    <p class="text-secondary mb-4">Venha nos visitar e tomar um café enquanto discutimos o futuro da sua empresa.</p>
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fas fa-location-dot me-3 fs-4 text-info"></i>
+                        <span>Sede GLcorp - Centro Tecnológico</span>
+                    </div>
+                    <div class="d-flex align-items-center mb-4">
+                        <i class="fas fa-phone me-3 fs-4 text-info"></i>
+                        <span>+55 (11) 4002-8922</span>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="flip-up">
+                    <div class="map-container shadow">
+                        <iframe 
+                            src="https://maps.app.goo.gl/XaJ4KNYvUqq2McaX6" 
+                            width="100%" 
+                            height="400" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center">
+        <div class="container">
+            <div class="mb-4">
+                <a href="#" class="text-white me-4"><i class="fab fa-linkedin fs-3"></i></a>
+                <a href="#" class="text-white me-4"><i class="fab fa-instagram fs-3"></i></a>
+                <a href="#" class="text-white"><i class="fab fa-twitter fs-3"></i></a>
+            </div>
+            <p class="text-secondary mb-0">&copy; 2023 GLcorp Sistemas de Gestão RH. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Inicializa as animações
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+    </script>
+</body>
+</html>
